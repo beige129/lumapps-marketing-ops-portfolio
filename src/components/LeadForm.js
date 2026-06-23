@@ -105,24 +105,22 @@ export function setupLeadForm(trackEvent, scoringTools) {
       leadPriority
     );
 
-    trackEvent("form_submitted", {
-      form_name: "book_demo_form",
-      full_name: fullName,
-      work_email: workEmail,
-      lead_email_domain: leadEmailDomain,
-      company_name: companyName,
-      company_size: companySize,
-      pain_point: painPoint,
-      intent_score: intentScore,
-      lead_priority: leadPriority,
-      crm_status: "ready_for_review",
-      lifecycle_stage: "marketing_qualified_lead",
-      recommended_follow_up: recommendedFollowUp,
-      project: "workhub_ai",
-      source: "lead_capture_demo"
-    });
-
-    demoForm.reset();
+      trackEvent("form_submitted", {
+    form_name: "book_demo_form",
+    lead_email_domain: leadEmailDomain,
+    company_name: companyName,
+    company_size: companySize,
+    pain_point: painPoint,
+    intent_score: intentScore,
+    lead_priority: leadPriority,
+    crm_status: "ready_for_review",
+    lifecycle_stage: "marketing_qualified_lead",
+    recommended_follow_up: recommendedFollowUp,
+    contains_personal_data: false,
+    project: "workhub_ai",
+    source: "lead_capture_demo"
+  });
+      demoForm.reset();
 
     const eventLog = document.getElementById("event-log");
     if (eventLog) {
