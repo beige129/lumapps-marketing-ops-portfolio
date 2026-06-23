@@ -1,25 +1,26 @@
 # AI-Powered Marketing Operations Portfolio
 
-This is a hands-on marketing operations portfolio created by Jen Kim.
+A hands-on marketing operations portfolio by Jen Kim.
 
-## Portfolio Focus
+## Focus
 
 This portfolio demonstrates practical skills in:
 
-- Google Tag Manager-style event tracking
+- GTM-style event tracking
 - GA4 / Mixpanel event naming logic
 - UTM capture and attribution fields
+- Lead form tracking
 - Intent scoring
-- CRM-ready lead data workflows
+- CRM-ready lead payloads
 - AI-powered marketing operations automation
 
-## Demo Project
+## Current Project
 
 ### WorkHub AI
 
 WorkHub AI is a fictional B2B SaaS landing page for hybrid and frontline teams.
 
-The goal of this demo is to show how marketing engagement signals can be captured and used for:
+The demo shows how marketing engagement signals can be captured and used for:
 
 - Campaign attribution
 - Lead scoring
@@ -27,32 +28,13 @@ The goal of this demo is to show how marketing engagement signals can be capture
 - Marketing automation
 - AI-powered lead summaries
 
-## Example Events
+## Environment Variables
 
-- page_viewed
-- portfolio_cta_clicked
-- guide_downloaded
-- demo_requested
-- webinar_registered
-- newsletter_subscribed
-- contact_clicked
+Create a local `.env` file based on `.env.example`.
 
-## Example Attribution Fields
+Never commit `.env`.
 
-- utm_source
-- utm_medium
-- utm_campaign
-- utm_content
-- first_touch_source
-- last_touch_source
-- intent_level
-- crm_status
-
-## Next Steps
-
-- Add Google Tag Manager
-- Connect GA4 events
-- Connect Mixpanel live events
-- Add form submission tracking
-- Add n8n automation workflow
-- Add CRM-ready lead data cleaning case study
+```env
+VITE_GTM_ID=
+VITE_GA4_MEASUREMENT_ID=
+VITE_MIXPANEL_TOKEN=
