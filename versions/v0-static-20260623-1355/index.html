@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>AI-Powered Marketing Operations Portfolio | Jen Kim</title>
+  <meta
+    name="description"
+    content="A hands-on marketing operations portfolio demonstrating GTM-style event tracking, attribution logic, CRM-ready lead workflows and AI-powered automation."
+  />
+
+  <!-- 
+    Later you can paste Google Tag Manager code here.
+    For now, this portfolio works without GTM.
+  -->
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <div class="logo">Jen Kim</div>
+      <nav>
+        <a href="#projects">Projects</a>
+        <a href="#tracking-demo">Live Demo</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Marketing Ops · Tracking · Data Quality · AI Automation</p>
+          <h1>AI-Powered Marketing Operations Portfolio</h1>
+          <p class="hero-text">
+            Tracking, attribution, data quality and AI automation for B2B growth teams.
+          </p>
+          <p class="hero-subtext">
+            I combine business development, customer operations and hands-on automation experience
+            to help marketing teams work with cleaner data, clearer reporting and smarter workflows.
+          </p>
+
+          <div class="hero-actions">
+            <button class="primary-btn tracking-btn" data-event="portfolio_cta_clicked" data-label="view_projects">
+              View Projects
+            </button>
+            <button class="secondary-btn tracking-btn" data-event="contact_clicked" data-label="contact_top">
+              Contact Me
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <h2>Portfolio Focus</h2>
+          <ul>
+            <li>GTM-style event tracking</li>
+            <li>GA4 / Mixpanel event logic</li>
+            <li>UTM and attribution fields</li>
+            <li>CRM-ready lead data</li>
+            <li>AI-powered marketing workflows</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container two-column">
+        <div>
+          <p class="eyebrow">Why this portfolio</p>
+          <h2>From click to CRM</h2>
+        </div>
+        <div>
+          <p>
+            My focus is not only on collecting leads, but on making marketing signals usable:
+            tracking intent, cleaning data, enriching records, and automating the handoff between
+            marketing and revenue teams.
+          </p>
+          <p>
+            This portfolio was created for marketing operations, martech and AI workflow roles
+            where hands-on execution, data quality and clear communication matter.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section section-light">
+      <div class="container">
+        <p class="eyebrow">Selected projects</p>
+        <h2>Marketing operations projects</h2>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <span class="project-number">01</span>
+            <h3>WorkHub AI Tracking Demo</h3>
+            <p>
+              A demo B2B SaaS landing page designed to show CTA tracking, form tracking and
+              event naming logic for GA4, Mixpanel and Google Tag Manager.
+            </p>
+            <div class="tag-list">
+              <span>GTM</span>
+              <span>GA4</span>
+              <span>Mixpanel</span>
+              <span>Event tracking</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <span class="project-number">02</span>
+            <h3>Attribution & Intent Scoring</h3>
+            <p>
+              A structured model for turning marketing engagement signals into intent levels,
+              campaign attribution fields and CRM-ready lead insights.
+            </p>
+            <div class="tag-list">
+              <span>UTM</span>
+              <span>Attribution</span>
+              <span>Intent score</span>
+              <span>Funnel logic</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <span class="project-number">03</span>
+            <h3>CRM-Ready Lead Workflow</h3>
+            <p>
+              A data cleaning workflow using API-sourced company data, SQL logic, deduplication,
+              field validation and CRM-ready exports.
+            </p>
+            <div class="tag-list">
+              <span>SQL</span>
+              <span>Lead data</span>
+              <span>Deduplication</span>
+              <span>Data quality</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <span class="project-number">04</span>
+            <h3>AI Marketing Ops Automation</h3>
+            <p>
+              A prototype workflow connecting form submissions, lead scoring, AI-generated lead
+              summaries and sales-ready notifications.
+            </p>
+            <div class="tag-list">
+              <span>n8n</span>
+              <span>AI workflow</span>
+              <span>Lead scoring</span>
+              <span>Automation</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="tracking-demo" class="section">
+      <div class="container">
+        <p class="eyebrow">Live tracking demo</p>
+        <h2>WorkHub AI demo landing page</h2>
+        <p class="section-intro">
+          WorkHub AI is a fictional B2B SaaS product for hybrid and frontline teams.
+          The buttons below simulate marketing engagement events that can be sent to
+          GTM, GA4, Mixpanel or a CRM workflow.
+        </p>
+
+        <div class="demo-card">
+          <div>
+            <h3>WorkHub AI</h3>
+            <p>
+              An AI-powered employee hub for internal communication, onboarding,
+              knowledge sharing and frontline workforce engagement.
+            </p>
+          </div>
+
+          <div class="cta-grid">
+            <button class="primary-btn tracking-btn" data-event="guide_downloaded" data-label="download_guide">
+              Download AI Employee Hub Guide
+            </button>
+
+            <button class="primary-btn tracking-btn" data-event="demo_requested" data-label="book_demo">
+              Book a Demo
+            </button>
+
+            <button class="secondary-btn tracking-btn" data-event="webinar_registered" data-label="watch_webinar">
+              Watch Webinar
+            </button>
+
+            <button class="secondary-btn tracking-btn" data-event="newsletter_subscribed" data-label="subscribe_newsletter">
+              Subscribe Newsletter
+            </button>
+          </div>
+        </div>
+
+        <div class="event-panel">
+          <h3>Event log</h3>
+          <p>
+            Click a CTA above. The event will appear here and in the browser console.
+            Later, this logic can be connected to GTM, GA4 and Mixpanel.
+          </p>
+          <pre id="event-log">No event tracked yet.</pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-light">
+      <div class="container">
+        <p class="eyebrow">Attribution logic</p>
+        <h2>Example intent scoring model</h2>
+
+        <div class="score-table">
+          <div class="score-row score-header">
+            <span>Signal</span>
+            <span>Score</span>
+            <span>Intent meaning</span>
+          </div>
+          <div class="score-row">
+            <span>Visited pricing page</span>
+            <span>+30</span>
+            <span>Commercial research</span>
+          </div>
+          <div class="score-row">
+            <span>Clicked demo CTA</span>
+            <span>+40</span>
+            <span>High buying intent</span>
+          </div>
+          <div class="score-row">
+            <span>Downloaded guide</span>
+            <span>+25</span>
+            <span>Education-stage interest</span>
+          </div>
+          <div class="score-row">
+            <span>Registered for webinar</span>
+            <span>+20</span>
+            <span>Engaged research</span>
+          </div>
+          <div class="score-row">
+            <span>Only blog visit</span>
+            <span>+5</span>
+            <span>Low intent</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <p class="eyebrow">Contact</p>
+        <h2>Let’s connect</h2>
+        <p>
+          I am interested in marketing operations, growth operations, AI-powered workflows
+          and practical automation for international teams.
+        </p>
+        <button class="primary-btn tracking-btn" data-event="contact_clicked" data-label="contact_bottom">
+          Contact Jen
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Jen Kim · AI-Powered Marketing Operations Portfolio</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
